@@ -3137,7 +3137,7 @@ a {
     padding:11px;
     gap:7px
   }
-  
+
   .explore-hub-copy strong {
     font-size:15px
   }
@@ -3161,6 +3161,7 @@ a {
     font-size:21px;
     white-space:normal
   }
+
   .process-steps {
     grid-template-columns:repeat(2,minmax(0,1fr));
     border:0;
@@ -3168,6 +3169,7 @@ a {
     margin:0;
     gap:10px
   }
+
   .process-step,.process-step:first-child {
     display:flex;
     flex-direction:column;
@@ -3177,6 +3179,7 @@ a {
     gap:6px;
     min-width:0
   }
+  
   .process-node {
     display:none
   }
