@@ -3126,16 +3126,18 @@ a {
   .explore-hub-card,.detail-pattern-card,.detail-project-card {
     grid-template-columns:1fr
   }
-  
+
   .explore-hub-image {
     min-height:0;
     height:auto;
     aspect-ratio:1.35
   }
+
   .explore-hub-copy {
     padding:11px;
     gap:7px
   }
+  
   .explore-hub-copy strong {
     font-size:15px
   }
