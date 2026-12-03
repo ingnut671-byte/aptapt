@@ -3183,15 +3183,18 @@ a {
   .process-node {
     display:none
   }
+
   .process-icon {
     margin:0 0 3px
   }
   .process-num {
     margin:0
   }
+
   .process-step strong {
     font-size:15px
   }
+
   .process-step small {
     font-size:10px;
     overflow-wrap:anywhere
@@ -3207,6 +3210,7 @@ a {
   .compare-item img {
     padding:8% 8% 24%
   }
+  
   .compare-item figcaption {
     font-size:9px;
     letter-spacing:0;
