@@ -3087,6 +3087,7 @@ a {
     font-size:15px;
     line-height:1.45
   }
+
   .card-arrow {
     width:21px;
     height:21px;
@@ -3113,6 +3114,7 @@ a {
     font-size:15px;
     line-height:1.5
   }
+
   .design-text p {
     font-size:11px;
     line-height:1.7
@@ -3124,6 +3126,7 @@ a {
   .explore-hub-card,.detail-pattern-card,.detail-project-card {
     grid-template-columns:1fr
   }
+  
   .explore-hub-image {
     min-height:0;
     height:auto;
