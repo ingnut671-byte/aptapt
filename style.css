@@ -3210,7 +3210,7 @@ a {
   .compare-item img {
     padding:8% 8% 24%
   }
-  
+
   .compare-item figcaption {
     font-size:9px;
     letter-spacing:0;
@@ -3419,6 +3419,7 @@ a {
   padding:0 8px
 }
 
+
 .process-control {
   color:#c4b9a4;
   background:transparent;
@@ -3434,6 +3435,7 @@ a {
   transition:color .25s
 }
 
+
 .process-control strong {
   white-space:normal
 }
@@ -3446,6 +3448,7 @@ a {
 .process-control.selected,.process-control:hover {
   color:#f1d19a
 }
+
 
 .process-control.selected .process-node {
   background:#e2bd7c;
